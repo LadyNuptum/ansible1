@@ -14,7 +14,7 @@ Requisitos funcionales mínimos
 - Crear un unit file systemd en `/etc/systemd/system/` usando `template`.
 - Recargar systemd y habilitar/iniciar el servicio.
 - Verificar logs: `journalctl -u <servicio> -n 100`.
-
+ 
 Validaciones que debes incluir
 - `systemctl status <servicio>` (activo y habilitado)
 - `ss -tlnp | grep <puerto>` o `curl` si el servicio expone HTTP
